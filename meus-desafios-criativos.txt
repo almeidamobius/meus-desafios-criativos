@@ -1,0 +1,19 @@
+Quero que a IA analise gastos relacionados a locomoção e alimentação fora de casa para identificar quais dias, horarios e como está gastando.
+
+O resultado será usado por pessoas interessadas em economizar com esses gastos para apoiar melhores decisões e sugestões de melhor custo-beneficio.
+
+A entrega deve conter dashboard de cada dia da semana para se entender quando se gasta mais, texto com sugestões de restaurantes proximos que apresentam melhores custo beneficios e grafico sobre horario que se paga mais caro na locomoção
+
+O resultado será considerado bom se as sugestões de restaurantes se mostrarem mais viaveis.
+
+Contexto: Estou trabalhando com feedbacks de clientes bancários relacionados a gastos com alimentação fora de casa
+
+Dados disponíveis: A base contém gastos por dia da semana com alimentação fora de casa e gasto de locomoção diaria
+Critérios de análise: A IA deve classificar os feedbacks por criterio de avaliação
+Cuidados e restrições:
+
+Use apenas os dados fornecidos.
+Não invente números, causas ou conclusões.
+Não exponha dados pessoais ou sensíveis.
+Se houver informação insuficiente, indique a limitação.
+Use linguagem simples e educativa
